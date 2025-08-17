@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/react-gh-pages/static/css/main.6f7380fa.css",
-    "main.js": "/react-gh-pages/static/js/main.1b1c2374.js",
-    "static/js/453.5e1b4056.chunk.js": "/react-gh-pages/static/js/453.5e1b4056.chunk.js",
-    "index.html": "/react-gh-pages/index.html",
-    "main.6f7380fa.css.map": "/react-gh-pages/static/css/main.6f7380fa.css.map",
-    "main.1b1c2374.js.map": "/react-gh-pages/static/js/main.1b1c2374.js.map",
-    "453.5e1b4056.chunk.js.map": "/react-gh-pages/static/js/453.5e1b4056.chunk.js.map"
+    "main.css": "/hearts-and-scores/static/css/main.6f7380fa.css",
+    "main.js": "/hearts-and-scores/static/js/main.8dc6b696.js",
+    "static/js/453.5e1b4056.chunk.js": "/hearts-and-scores/static/js/453.5e1b4056.chunk.js",
+    "index.html": "/hearts-and-scores/index.html",
+    "main.6f7380fa.css.map": "/hearts-and-scores/static/css/main.6f7380fa.css.map",
+    "main.8dc6b696.js.map": "/hearts-and-scores/static/js/main.8dc6b696.js.map",
+    "453.5e1b4056.chunk.js.map": "/hearts-and-scores/static/js/453.5e1b4056.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.6f7380fa.css",
-    "static/js/main.1b1c2374.js"
+    "static/js/main.8dc6b696.js"
   ]
 }
